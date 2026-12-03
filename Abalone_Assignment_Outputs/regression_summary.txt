@@ -1,0 +1,25 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:         Shucked weight   R-squared:                       0.940
+Model:                            OLS   Adj. R-squared:                  0.940
+Method:                 Least Squares   F-statistic:                 5.229e+04
+Date:                Thu, 03 Dec 2026   Prob (F-statistic):               0.00
+Time:                        16:38:18   Log-Likelihood:                 4967.9
+No. Observations:                3338   AIC:                            -9932.
+Df Residuals:                    3336   BIC:                            -9920.
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+================================================================================
+                   coef    std err          t      P>|t|      [0.025      0.975]
+--------------------------------------------------------------------------------
+const           -0.0058      0.002     -3.094      0.002      -0.009      -0.002
+Whole weight     0.4415      0.002    228.679      0.000       0.438       0.445
+==============================================================================
+Omnibus:                      402.914   Durbin-Watson:                   1.959
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             4179.845
+Skew:                           0.071   Prob(JB):                         0.00
+Kurtosis:                       8.480   Cond. No.                         3.67
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.

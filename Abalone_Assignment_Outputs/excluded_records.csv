@@ -1,0 +1,5 @@
+original_row_index,Sex,Length,Diameter,Height,Whole weight,Shucked weight,Viscera weight,Shell weight,Rings,Reason
+1210,I,0.185,0.375,0.12,0.4645,0.196,0.1045,0.15,6,Implausible measurement
+1257,I,0.43,0.34,0.0,0.428,0.2065,0.086,0.115,8,Implausible measurement
+2051,F,0.455,0.355,1.13,0.594,0.332,0.116,0.1335,8,Implausible measurement
+3996,I,0.315,0.23,0.0,0.134,0.0575,0.0285,0.3505,6,Implausible measurement
